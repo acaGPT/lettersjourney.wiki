@@ -1,5 +1,7 @@
 # 第 1 课讲稿　牛头与飞鸟（A, A）
 
+> 返回 [课程首页](https://github.com/acaGPT/lettersjourney/wiki/Home)；页面导航亦见侧栏 [Home](https://github.com/acaGPT/lettersjourney/wiki/Home)。
+
 > 🔒 **Copyright (c) 2026 Binny. All rights reserved. 保留所有权利。** 本页为课程材料，未经书面许可不得转载、改编、商用或公开发布。
 
 > 所属课程：字母的旅程：从尼罗河到英吉利

@@ -1,5 +1,7 @@
 # 课程大纲
 
+> 返回 [课程首页](https://github.com/acaGPT/lettersjourney/wiki/Home)；页面导航亦见侧栏 [Home](https://github.com/acaGPT/lettersjourney/wiki/Home)。
+
 > 课程英文题名：*The Journey of Letters: From the Nile to England — An Etymological Alphabet Course Grounded in Homer's Greek*
 >
 > **English Abstract.** This syllabus designs a 20-lesson, three-unit English alphabet-etymology course for a mixed-age cohort. It uses Homer's Greek text — the Greek stage of the alphabet's evolution from Phoenician to Latin — as the primary corpus, and pairs it with authoritative English annotated editions (Loeb, Lattimore, Fagles, Wilson, Green, Kirk, Heubeck) to bridge Greek letters and English vocabulary. Each lesson introduces a letter through its pictographic origin, a Homeric Greek exemplar, and an English cognate, closing with a mixed-age project (posters, a pictographic storybook, and a graduation showcase).
